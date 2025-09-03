@@ -1,0 +1,28 @@
+html{
+    width: 35%;
+    height: 90%;
+    margin-left: 1px;
+    margin-top: 1px;
+    border: solid blue;
+    border-width: thin;
+
+}
+
+h1{
+    font-size: 36px;
+    color: blue;
+}
+
+h2{
+    font-size: 32px;
+    color: red;
+}
+
+.inline{
+    display: inline;
+}
+
+.brug {
+    width: 150px;
+    height: 125px;
+}
